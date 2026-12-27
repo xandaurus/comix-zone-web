@@ -1,0 +1,66 @@
+{
+  "note": "Photorealistic modern art for title, menu, logo, SEGA screen, and Episode 1 pages. Other keys stay as high-res placeholders. Keep the same relative paths.",
+  "scale": 3,
+  "assets": [
+    {
+      "key": "title.png",
+      "original": "public/assets/original/title.png",
+      "modern": "public/assets/modern/title.png",
+      "reference": "title.png"
+    },
+    {
+      "key": "menu.png",
+      "original": "public/assets/original/menu.png",
+      "modern": "public/assets/modern/menu.png",
+      "reference": "menu.png"
+    },
+    {
+      "key": "menu_options.png",
+      "original": "public/assets/original/menu_options.png",
+      "modern": "public/assets/modern/menu_options.png",
+      "reference": "menu_options.png"
+    },
+    {
+      "key": "page_0.png",
+      "original": "public/assets/original/page_0.png",
+      "modern": "public/assets/modern/page_0.png",
+      "reference": "page_0.png"
+    },
+    {
+      "key": "page_1.png",
+      "original": "public/assets/original/page_1.png",
+      "modern": "public/assets/modern/page_1.png",
+      "reference": "page_1.png"
+    },
+    {
+      "key": "sketch_sheet.png",
+      "original": "public/assets/original/sketch_sheet.png",
+      "modern": "public/assets/modern/sketch_sheet.png",
+      "reference": "sketch_sheet.png"
+    },
+    {
+      "key": "enemy_sheet.png",
+      "original": "public/assets/original/enemy_sheet.png",
+      "modern": "public/assets/modern/enemy_sheet.png",
+      "reference": "enemy_sheet.png"
+    },
+    {
+      "key": "font.png",
+      "original": "public/assets/original/font.png",
+      "modern": "public/assets/modern/font.png",
+      "reference": "font.png"
+    },
+    {
+      "key": "logo.png",
+      "original": "public/assets/original/logo.png",
+      "modern": "public/assets/modern/logo.png",
+      "reference": "logo.png"
+    },
+    {
+      "key": "sega.png",
+      "original": "public/assets/original/sega.png",
+      "modern": "public/assets/modern/sega.png",
+      "reference": "sega.png"
+    }
+  ]
+}
